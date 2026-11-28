@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — a bedtime puzzle</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles/lullock.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="night" width="1280" height="800" aria-label="Lullock, a slow bedtime puzzle"></canvas>
+  <div id="hint" aria-live="polite"></div>
+  <div id="controls">
+    <button id="turn-left" type="button" aria-label="Turn the petal left">&#10226;</button>
+    <button id="settle" type="button">Settle</button>
+    <button id="turn-right" type="button" aria-label="Turn the petal right">&#10227;</button>
+    <button id="sound" type="button" aria-label="Sound on or off">Sound: on</button>
+  </div>
+  <p id="note">Lullock — one slow puzzle, no score, no timer. Turn the petal gently, settle it when it feels right, and let the night dim.</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+/* Lullock — calm low-contrast styling for the page around the canvas.
+   The canvas carries the scene; this sheet only keeps the frame quiet. */
+:root {
+  --ink: #cfd3e8;
+  --ink-dim: #8d92b0;
+  --panel: rgba(24, 26, 48, 0.55);
+  --line: rgba(207, 211, 232, 0.22);
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #14162a;
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px;
+}
+
+#night {
+  width: min(1280px, 96vw);
+  height: auto;
+  display: block;
+  border-radius: 18px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.45);
+  background: #1b1e38;
+  touch-action: none;
+}
+
+#hint {
+  min-height: 1.4em;
+  font-size: 17px;
+  letter-spacing: 0.04em;
+  color: var(--ink-dim);
+  text-align: center;
+}
+
+#controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+#controls button {
+  font-family: inherit;
+  font-size: 16px;
+  color: var(--ink);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 9px 20px;
+  cursor: pointer;
+}
+
+#controls button:hover,
+#controls button:focus-visible {
+  border-color: rgba(207, 211, 232, 0.55);
+  outline: none;
+}
+
+#controls button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+#note {
+  margin: 2px 0 0;
+  max-width: 640px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink-dim);
+}
